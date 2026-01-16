@@ -5,3 +5,4 @@ const config = {
 };
 
 export default config;
+// File: gestao-educacao/src/app/globals.css
